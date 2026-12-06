@@ -2,7 +2,7 @@
 layout: study--newsletter
 title: 'No-snow November'
 number: '483'
-date: '2026-12-06 09:30:34 -0500'
+date: '2026-12-06 11:35:00 -0500'
 published: true
 ---
 
